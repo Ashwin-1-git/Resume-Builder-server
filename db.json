@@ -1,0 +1,29 @@
+{
+  "resumes": [
+    {
+      "id": "0db3",
+      "username": "karthik Kt",
+      "jobtiles": "mern",
+      "location": "kochi",
+      "email": "",
+      "mobile": "",
+      "github": "",
+      "linkedin": "",
+      "portfolio": "",
+      "course": "",
+      "college": "",
+      "university": "",
+      "passoutyear": "",
+      "Jobtype": "",
+      "company": "",
+      "clocation": "",
+      "duration": "",
+      "userSkills": [
+        "EXCEL",
+        "EXPRESS JS"
+      ],
+      "summary": "Passionate MERN Stack Developer skilled in building full-stack web applications using MongoDB, Express.js, React.js, and Node.js. Focused on creating responsive, user-friendly interfaces and efficient backend with clean, maintainable code."
+    }
+  ],
+  "history": []
+}
